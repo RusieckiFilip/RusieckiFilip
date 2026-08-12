@@ -1,6 +1,6 @@
 ## Filip Rusiecki
 
-Computational engineer working on machine learning for physical and infrastructure
+Engineer working on machine learning for physical and infrastructure
 systems — medical imaging, traffic control, and high-performance computing.
 
 MSc Computational Engineering, ICM University of Warsaw (2025) ·
