@@ -3,8 +3,9 @@
 Engineer working on machine learning for physical and infrastructure
 systems — medical imaging, traffic control, and high-performance computing.
  
-MSc Computational Engineering, ICM University of Warsaw (2025) ·
-BEng Aircraft Engines, Warsaw University of Technology (2022)
+MSc Computational Engineering (HPC · AI · Big Data), ICM University
+of Warsaw (2025) · BEng Aerospace Engineering, Warsaw University of
+Technology (2022)
  
 ---
  
